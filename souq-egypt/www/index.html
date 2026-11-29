@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>سوق مصر — تاجر شاطر</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+  <header class="header">
+    <h1>🛒 سوق مصر</h1>
+    <p class="subtitle">اشترِ رخيصاً، وبِع غالياً، وفاصل مع الزباين!</p>
+  </header>
+
+  <div class="stats">
+    <div class="stat"><span class="stat-label">💰 فلوسك</span><strong id="money">200</strong></div>
+    <div class="stat"><span class="stat-label">📅 اليوم</span><strong id="dayLabel">1 / 7</strong></div>
+    <div class="stat"><span class="stat-label">⭐ سمعتك</span><strong id="repLabel">50</strong></div>
+    <div class="stat"><span class="stat-label">🎯 الهدف</span><strong id="targetLabel">1000</strong></div>
+  </div>
+  <p class="best">🏆 أفضل مبلغ وصلت له: <strong id="best">0</strong> جنيه · <button class="mini-btn" id="soundBtn">🔊 الصوت: شغال</button></p>
+
+  <!-- شاشة البداية -->
+  <section class="card" id="startScreen">
+    <h2>أهلاً يا تاجر! 👋</h2>
+    <p class="how">معاك <strong>200 جنيه</strong> ودكان صغير في السوق.<br>
+    اشترِ بضاعة من الجملة لما سعرها رخيص، وبِعها للزباين بسعر أعلى.<br>
+    فاصل مع الزبون البخيل، وكبّر دكانك بالتلاجة والإعلانات.<br>
+    <strong>المطلوب: توصّل لـ 1000 جنيه قبل نهاية اليوم السابع!</strong><br>
+    لو فلّست ومعندكش بضاعة تبيعها… خسرت 😢</p>
+    <p class="how">💡 نصيحة: الأسعار بتتغير كل يوم — اشترِ لما ترخص، والسمك بيبوظ بسرعة من غير تلاجة!</p>
+    <button class="btn btn-primary big" id="startBtn">▶ ابدأ البيع</button>
+  </section>
+
+  <!-- شاشة السوق (الشراء + الترقيات) -->
+  <section class="card hidden" id="marketScreen">
+    <h2>🏪 سوق الجملة — <span id="marketDay">اليوم 1</span></h2>
+    <p class="event" id="eventBanner">يوم عادي — الأسعار مستقرة.</p>
+    <p class="hint">الأسعار بتتغير كل يوم. السهم الأخضر يعني السعر نزل عن امبارح (فرصة!) والأحمر يعني غلي.</p>
+    <div id="marketList"></div>
+
+    <h3>⬆️ كبّر دكانك</h3>
+    <div id="upgradesList"></div>
+    <p class="msg" id="marketMsg"></p>
+
+    <div class="actions">
+      <button class="btn btn-primary big" id="toSellBtn">ابدأ البيع للزباين ▶</button>
+    </div>
+  </section>
+
+  <!-- شاشة البيع -->
+  <section class="card hidden" id="sellScreen">
+    <h2>🧑‍🤝‍🧑 زباين اليوم — <span id="custCount">0</span></h2>
+    <div class="customer" id="custCard">
+      <div class="cust-emoji" id="custEmoji">🧕</div>
+      <h3 id="custName">أم أحمد</h3>
+      <p id="custWant">عايزة 2 كيلو طماطم</p>
+      <p class="offer">عرضها: <strong id="custOffer">20</strong> جنيه</p>
+      <p class="offer-hint" id="custHint"></p>
+    </div>
+    <div class="actions">
+      <button class="btn btn-primary" id="acceptBtn">✅ وافق وبِع</button>
+      <button class="btn btn-warn" id="haggleBtn">🤝 فاصل معاه</button>
+      <button class="btn" id="rejectBtn">❌ ارفض</button>
+    </div>
+    <p class="msg" id="sellMsg"></p>
+    <div class="log" id="sellLog"></div>
+    <div class="actions">
+      <button class="btn hidden" id="endSellBtn">🌙 اقفل الدكان وخلّص اليوم</button>
+    </div>
+  </section>
+
+  <!-- ملخص اليوم -->
+  <section class="card hidden" id="summaryScreen">
+    <h2>🌙 ملخص اليوم <span id="sumDay">1</span></h2>
+    <div id="sumText"></div>
+    <div class="actions">
+      <button class="btn btn-primary big" id="nextDayBtn">➜ اليوم اللي بعده</button>
+    </div>
+  </section>
+
+  <!-- شاشة النهاية -->
+  <section class="card hidden" id="endScreen">
+    <h2 id="endTitle">🎉 مبروك!</h2>
+    <p id="endText"></p>
+    <p>💰 فلوسك النهائية: <strong id="finalMoney">0</strong> جنيه</p>
+    <p>🏆 أفضل مبلغ: <strong id="finalBest">0</strong> جنيه</p>
+    <div class="actions">
+      <button class="btn btn-primary big" id="replayBtn">🔄 العب من جديد</button>
+    </div>
+  </section>
+
+  <footer class="footer">سوق مصر — لعبة بدون إنترنت وبدون حساب · الأسعار والزباين بيتغيروا كل مرة</footer>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

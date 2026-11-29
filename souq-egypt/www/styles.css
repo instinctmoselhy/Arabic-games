@@ -1,0 +1,51 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Segoe UI",Tahoma,Arial,sans-serif;background:linear-gradient(160deg,#78350f,#b45309);min-height:100vh;color:#1f2937;padding:16px}
+.app{max-width:520px;margin:0 auto}
+.header{text-align:center;color:#fff;margin:8px 0 14px}
+.header h1{font-size:30px}
+.subtitle{opacity:.92;margin-top:4px;font-size:14px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:10px}
+.stat{background:#fff;border-radius:14px;padding:10px 4px;text-align:center;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+.stat-label{display:block;font-size:12px;color:#6b7280}
+.stat strong{font-size:19px;color:#92400e}
+.best{text-align:center;color:#fff;font-size:14px;margin-bottom:12px}
+.mini-btn{background:rgba(255,255,255,.2);color:#fff;border:1px solid rgba(255,255,255,.5);border-radius:99px;padding:3px 10px;cursor:pointer;font-size:13px}
+.card{background:#fffdf5;border-radius:20px;padding:18px;box-shadow:0 8px 24px rgba(0,0,0,.25);margin-bottom:14px}
+.card h2{color:#92400e;margin-bottom:10px;font-size:22px;text-align:center}
+.card h3{color:#92400e;margin:14px 0 8px}
+.hidden{display:none}
+.how{line-height:1.9;font-size:15px;margin-bottom:12px}
+.event{background:#fef3c7;border:1px solid #f59e0b;border-radius:12px;padding:10px;font-weight:700;text-align:center;margin-bottom:10px}
+.hint{font-size:13px;color:#6b7280;margin-bottom:10px;line-height:1.6}
+.good-row{display:flex;align-items:center;gap:8px;background:#fff;border:1px solid #fde68a;border-radius:14px;padding:10px;margin-bottom:8px}
+.good-ico{font-size:30px}
+.good-info{flex:1}
+.good-info b{font-size:16px}
+.good-info small{display:block;color:#6b7280;font-size:12px;line-height:1.5}
+.price{font-weight:800;color:#92400e;font-size:17px;white-space:nowrap}
+.up{color:#15803d}.down{color:#dc2626}
+.qty{display:flex;align-items:center;gap:6px}
+.qty button{width:32px;height:32px;border-radius:50%;border:1px solid #d1d5db;background:#fff;font-size:18px;font-weight:800;cursor:pointer}
+.qty span{min-width:22px;text-align:center;font-weight:800}
+.buy-btn{background:#f59e0b;color:#fff;border:none;border-radius:12px;padding:10px 12px;font-weight:800;cursor:pointer;font-size:14px}
+.buy-btn:disabled{background:#d1d5db;cursor:not-allowed}
+.upg{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid #e5e7eb;border-radius:14px;padding:10px;margin-bottom:8px}
+.upg .upg-ico{font-size:28px}
+.upg .upg-info{flex:1}
+.upg .upg-info small{display:block;color:#6b7280;line-height:1.5}
+.msg{min-height:24px;font-weight:700;text-align:center;margin:8px 0;color:#92400e}
+.actions{display:flex;gap:8px;margin-top:10px}
+.btn{flex:1;padding:13px 10px;border:1px solid #e5e7eb;border-radius:14px;background:#fff;font-size:16px;font-weight:700;cursor:pointer}
+.btn-primary{background:#ea580c;color:#fff;border:none}
+.btn-warn{background:#facc15;color:#78350f;border:none}
+.big{font-size:18px}
+.customer{background:linear-gradient(160deg,#fff7ed,#ffedd5);border:2px solid #f59e0b;border-radius:18px;padding:18px;text-align:center;margin-bottom:12px;animation:pop .25s ease}
+@keyframes pop{from{transform:scale(.95);opacity:.5}to{transform:scale(1);opacity:1}}
+.cust-emoji{font-size:52px}
+.customer h3{margin:6px 0}
+.customer p{font-size:16px;line-height:1.7}
+.offer{font-size:19px}
+.offer-hint{font-size:13px;color:#6b7280}
+.log{background:#f9fafb;border-radius:12px;padding:10px;font-size:13px;line-height:1.8;max-height:140px;overflow:auto;margin-top:10px}
+.log div{border-bottom:1px dashed #e5e7eb;padding:2px 0}
+.footer{text-align:center;color:rgba(255,255,255,.85);font-size:13px;margin:16px 0}
