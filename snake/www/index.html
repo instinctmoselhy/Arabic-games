@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>لعبة الثعبان</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+  <header class="header">
+    <h1>🐍 لعبة الثعبان</h1>
+    <p class="subtitle">كُل التفاح، تجنّب الجدران وذيلك، وكلما أكلت أكثر زادت السرعة!</p>
+  </header>
+
+  <div class="stats">
+    <div class="stat"><span class="stat-label">النقاط</span><strong id="score">0</strong></div>
+    <div class="stat"><span class="stat-label">الطول</span><strong id="length">3</strong></div>
+    <div class="stat"><span class="stat-label">السرعة</span><strong id="speed">1</strong></div>
+    <div class="stat"><span class="stat-label">🏆 الأفضل</span><strong id="best">0</strong></div>
+  </div>
+
+  <main class="stage">
+    <canvas id="game" width="360" height="360" aria-label="لعبة الثعبان"></canvas>
+    <div class="overlay hidden" id="overlay">
+      <h2 id="overlayTitle">🐍 جاهز؟</h2>
+      <p id="overlayText">اسحب بإصبعك أو استخدم الأسهم للتحكم</p>
+      <button class="btn btn-primary" id="startBtn">▶ ابدأ اللعب</button>
+    </div>
+  </main>
+
+  <div class="dpad" id="dpad" dir="ltr">
+    <span></span><button data-dir="up">↑</button><span></span>
+    <button data-dir="left">←</button><button data-dir="down">↓</button><button data-dir="right">→</button>
+  </div>
+  <p class="hint-text">اسحب على اللوحة أو استخدم الأسهم ولوحة الاتجاهات للتحكم</p>
+
+  <div class="actions">
+    <button class="btn btn-primary" id="playBtn">▶ العب</button>
+    <button class="btn" id="pauseBtn">⏸ إيقاف مؤقت</button>
+  </div>
+
+  <footer class="footer">تفاحة ذهبية = 50 نقطة! لعبة بدون إنترنت وبدون حساب</footer>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

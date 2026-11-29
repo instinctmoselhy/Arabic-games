@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>تحدي الرياضيات السريع</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+  <header class="header">
+    <h1>🧮 تحدي الرياضيات</h1>
+    <p class="subtitle">٦٠ ثانية فقط! حلّ أكبر عدد من المسائل — السلسلة المتتالية تضاعف نقاطك</p>
+  </header>
+
+  <div class="stats">
+    <div class="stat"><span class="stat-label">⏱ الوقت</span><strong id="timeLeft">60</strong></div>
+    <div class="stat"><span class="stat-label">النقاط</span><strong id="score">0</strong></div>
+    <div class="stat"><span class="stat-label">🔥 السلسلة</span><strong id="streak">0</strong></div>
+    <div class="stat"><span class="stat-label">🏆 الأفضل</span><strong id="best">0</strong></div>
+  </div>
+
+  <div class="timebar"><div class="timefill" id="timeFill"></div></div>
+
+  <div class="levels" id="levelBar">
+    <span>المستوى:</span>
+    <button class="level-btn active" data-level="1">1 · سهل</button>
+    <button class="level-btn" data-level="2">2 · متوسط</button>
+    <button class="level-btn" data-level="3">3 · صعب</button>
+  </div>
+
+  <main class="question-card">
+    <p class="q-count" id="qCount">السؤال 1</p>
+    <h2 class="question" id="question">جاهز؟</h2>
+    <p class="feedback" id="feedback">اضغط «ابدأ» ثم اختر الإجابة الصحيحة</p>
+  </main>
+
+  <div class="choices" id="choices"></div>
+
+  <div class="actions">
+    <button class="btn btn-primary" id="startBtn">▶ ابدأ التحدي</button>
+    <button class="btn" id="restartBtn">🔄 من جديد</button>
+  </div>
+
+  <div class="win hidden" id="winBox">
+    <h2>⏰ انتهى الوقت!</h2>
+    <p>النقاط: <strong id="finalScore"></strong> · إجابات صحيحة: <strong id="finalCorrect"></strong> · أطول سلسلة: <strong id="finalStreak"></strong></p>
+    <p id="gradeText"></p>
+    <button class="btn btn-primary" id="winReplayBtn">🔄 العب من جديد</button>
+  </div>
+
+  <footer class="footer">تحدي رياضيات بدون إنترنت وبدون حساب — أفضل نتيجتك محفوظة على جهازك</footer>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

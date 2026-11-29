@@ -1,0 +1,24 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Segoe UI",Tahoma,Arial,sans-serif;background:linear-gradient(160deg,#14532d,#22c55e);min-height:100vh;color:#1f2937;padding:16px}
+.app{max-width:480px;margin:0 auto}
+.header{text-align:center;color:#fff;margin:8px 0 16px}
+.header h1{font-size:28px}
+.subtitle{opacity:.9;margin-top:4px;font-size:14px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:12px}
+.stat{background:#fff;border-radius:14px;padding:10px 6px;text-align:center;box-shadow:0 4px 14px rgba(0,0,0,.15)}
+.stat-label{display:block;font-size:12px;color:#6b7280}
+.stat strong{font-size:20px;color:#15803d}
+.stage{position:relative;margin-bottom:14px}
+canvas{width:100%;aspect-ratio:1;border-radius:18px;display:block;box-shadow:0 8px 24px rgba(0,0,0,.3);touch-action:none}
+.overlay{position:absolute;inset:0;background:rgba(0,0,0,.72);border-radius:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;color:#fff;text-align:center;padding:20px}
+.overlay h2{font-size:26px}
+.overlay p{line-height:1.7}
+.dpad{display:grid;grid-template-columns:repeat(3,64px);gap:6px;justify-content:center;margin-bottom:8px}
+.dpad button{width:64px;height:56px;border:none;border-radius:14px;background:#fff;font-size:24px;font-weight:800;color:#15803d;cursor:pointer;box-shadow:0 4px 10px rgba(0,0,0,.2)}
+.dpad button:active{transform:scale(.92)}
+.dpad span{width:64px;height:56px}
+.hint-text{text-align:center;color:rgba(255,255,255,.9);font-size:13px;margin-bottom:12px}
+.actions{display:flex;gap:8px}
+.btn{flex:1;padding:13px 10px;border:1px solid #e5e7eb;border-radius:14px;background:#fff;font-size:16px;font-weight:700;cursor:pointer}
+.btn-primary{background:#f59e0b;color:#fff;border:none}
+.footer{text-align:center;color:rgba(255,255,255,.85);font-size:13px;margin:16px 0}

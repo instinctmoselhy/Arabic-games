@@ -1,0 +1,32 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Segoe UI",Tahoma,Arial,sans-serif;background:linear-gradient(160deg,#7c2d12,#ea580c);min-height:100vh;color:#1f2937;padding:16px}
+.app{max-width:480px;margin:0 auto}
+.header{text-align:center;color:#fff;margin:8px 0 16px}
+.header h1{font-size:28px}
+.subtitle{opacity:.9;margin-top:4px;font-size:14px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:12px}
+.stat{background:#fff;border-radius:14px;padding:10px 6px;text-align:center;box-shadow:0 4px 14px rgba(0,0,0,.15)}
+.stat-label{display:block;font-size:12px;color:#6b7280}
+.stat strong{font-size:20px;color:#c2410c}
+.board{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;background:#78350f;border-radius:18px;padding:10px;margin-bottom:12px}
+.tile{aspect-ratio:1;border-radius:12px;background:rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;font-size:28px;font-weight:800;color:#fff}
+.tile.t2{background:#fde68a;color:#78350f}.tile.t4{background:#fcd34d;color:#78350f}
+.tile.t8{background:#fb923c;color:#fff}.tile.t16{background:#f97316;color:#fff}
+.tile.t32{background:#ef4444;color:#fff}.tile.t64{background:#dc2626;color:#fff}
+.tile.t128{background:#facc15;color:#78350f;font-size:24px}.tile.t256{background:#eab308;color:#78350f;font-size:24px}
+.tile.t512{background:#84cc16;color:#fff;font-size:24px}.tile.t1024{background:#22c55e;color:#fff;font-size:22px}
+.tile.t2048{background:#f59e0b;color:#fff;font-size:22px;box-shadow:0 0 18px #fbbf24}
+.tile.t4096,.tile.t8192{background:#7c3aed;color:#fff;font-size:20px}
+.message{text-align:center;color:#fff;min-height:24px;margin-bottom:10px;font-weight:700}
+.dpad{display:grid;grid-template-columns:repeat(3,64px);gap:6px;justify-content:center;margin-bottom:14px}
+.dpad button{width:64px;height:56px;border:none;border-radius:14px;background:#fff;font-size:24px;font-weight:800;color:#c2410c;cursor:pointer;box-shadow:0 4px 10px rgba(0,0,0,.2)}
+.dpad button:active{transform:scale(.92)}
+.dpad span{width:64px;height:56px}
+.actions{display:flex;gap:8px}
+.btn{flex:1;padding:13px 10px;border:1px solid #e5e7eb;border-radius:14px;background:#fff;font-size:16px;font-weight:700;cursor:pointer}
+.btn-primary{background:#f59e0b;color:#fff;border:none}
+.win{background:#fff;border-radius:20px;padding:24px;text-align:center;margin-top:14px;box-shadow:0 10px 30px rgba(0,0,0,.2)}
+.win h2{margin-bottom:10px}.win p{margin-bottom:14px;font-size:16px;line-height:1.7}
+.win .btn{margin-top:8px}
+.footer{text-align:center;color:rgba(255,255,255,.85);font-size:13px;margin:16px 0}
+@media(max-width:380px){.tile{font-size:22px}}

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>سودوكو عربي</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+  <header class="header">
+    <h1>🔢 سودوكو عربي</h1>
+    <p class="subtitle">املأ الشبكة بالأرقام من ١ إلى ٩ — بلا تكرار في أي صف أو عمود أو مربع</p>
+  </header>
+
+  <div class="stats">
+    <div class="stat"><span class="stat-label">الوقت</span><strong id="timer">0:00</strong></div>
+    <div class="stat"><span class="stat-label">الأخطاء</span><strong id="mistakes">0/3</strong></div>
+    <div class="stat"><span class="stat-label">التلميحات</span><strong id="hintsLeft">3</strong></div>
+    <div class="stat"><span class="stat-label">المتبقي</span><strong id="remaining">0</strong></div>
+  </div>
+
+  <div class="levels" id="levelBar">
+    <span>المستوى:</span>
+    <button class="level-btn active" data-level="easy">سهل</button>
+    <button class="level-btn" data-level="medium">متوسط</button>
+    <button class="level-btn" data-level="hard">صعب</button>
+  </div>
+  <p class="best">🏆 أفضل وقت (هذا المستوى): <strong id="best">—</strong></p>
+
+  <main class="board" id="board" aria-label="شبكة سودوكو"></main>
+
+  <p class="message" id="message">اختر خلية ثم اختر رقماً من اللوحة</p>
+
+  <div class="pad" id="pad"></div>
+
+  <div class="actions">
+    <button class="btn" id="eraseBtn">🧽 مسح</button>
+    <button class="btn" id="hintBtn">💡 تلميح</button>
+    <button class="btn btn-primary" id="newBtn">🔄 لعبة جديدة</button>
+  </div>
+
+  <div class="win hidden" id="winBox">
+    <h2>🎉 مبروك! حللت السودوكو</h2>
+    <p>الوقت: <strong id="finalTime"></strong> · الأخطاء: <strong id="finalMistakes"></strong></p>
+    <button class="btn btn-primary" id="winNextBtn">➜ مستوى أصعب</button>
+    <button class="btn" id="winReplayBtn">🔄 العب من جديد</button>
+  </div>
+
+  <div class="win hidden" id="loseBox">
+    <h2>😢 انتهت المحاولات</h2>
+    <p>وصلت إلى 3 أخطاء. جرّب مرة أخرى، ستتحسن مع الوقت!</p>
+    <button class="btn btn-primary" id="loseRetryBtn">🔄 حاول من جديد</button>
+  </div>
+
+  <footer class="footer">سودوكو بدون إنترنت وبدون حساب — كل لغز له حل واحد فقط</footer>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
