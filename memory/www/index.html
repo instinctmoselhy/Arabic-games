@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>لعبة الذاكرة والتركيز</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+  <header class="header">
+    <h1>🧠 لعبة الذاكرة</h1>
+    <p class="subtitle">اقلب البطاقات واجمع الأزواج المتشابهة</p>
+  </header>
+
+  <div class="stats">
+    <div class="stat"><span class="stat-label">النقاط</span><strong id="score">0</strong></div>
+    <div class="stat"><span class="stat-label">الحركات</span><strong id="moves">0</strong></div>
+    <div class="stat"><span class="stat-label">الوقت</span><strong id="timer">0 ث</strong></div>
+    <div class="stat"><span class="stat-label">الأزواج</span><strong id="pairs">0/6</strong></div>
+  </div>
+
+  <div class="levels" id="levelBar">
+    <span>المستوى:</span>
+    <button class="level-btn active" data-level="1">1 · سهل (6 أزواج)</button>
+    <button class="level-btn" data-level="2">2 · متوسط (8 أزواج)</button>
+    <button class="level-btn" data-level="3">3 · صعب (10 أزواج)</button>
+  </div>
+  <p class="best">🏆 أفضل نتيجة في هذا المستوى: <strong id="best">0</strong></p>
+
+  <main class="board" id="board" aria-label="بطاقات اللعبة"></main>
+
+  <div class="actions">
+    <button class="btn btn-primary" id="restartBtn">🔄 إعادة اللعب</button>
+    <button class="btn" id="nextBtn" disabled>المستوى التالي ➜</button>
+  </div>
+
+  <div class="win hidden" id="winBox">
+    <h2>🎉 مبروك! خلّصت كل الأزواج</h2>
+    <p>النقاط: <strong id="finalScore"></strong> · الحركات: <strong id="finalMoves"></strong> · الوقت: <strong id="finalTime"></strong></p>
+    <button class="btn btn-primary" id="winNextBtn">➜ المستوى التالي</button>
+    <button class="btn" id="winReplayBtn">🔄 العب نفس المستوى</button>
+  </div>
+
+  <footer class="footer">درّب ذاكرتك كل يوم — لعبة بدون إنترنت وبدون حساب</footer>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

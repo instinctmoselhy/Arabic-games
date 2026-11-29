@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>أسئلة معلومات عامة</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+  <header class="header">
+    <h1>❓ معلومات عامة</h1>
+    <p class="subtitle">اختبر معلوماتك في 10 أسئلة</p>
+  </header>
+
+  <div class="stats">
+    <div class="stat"><span class="stat-label">النقاط</span><strong id="score">0</strong></div>
+    <div class="stat"><span class="stat-label">السؤال</span><strong id="qNum">0/10</strong></div>
+    <div class="stat"><span class="stat-label">السلسلة 🔥</span><strong id="streak">0</strong></div>
+    <div class="stat"><span class="stat-label">أفضل نتيجة</span><strong id="best">0</strong></div>
+  </div>
+
+  <div class="categories" id="catBar">
+    <button class="cat-btn active" data-cat="all">كل الفئات 🌍</button>
+    <button class="cat-btn" data-cat="عامة">عامة</button>
+    <button class="cat-btn" data-cat="علوم">علوم 🔬</button>
+    <button class="cat-btn" data-cat="تاريخ">تاريخ 🏛️</button>
+    <button class="cat-btn" data-cat="جغرافيا">جغرافيا 🗺️</button>
+    <button class="cat-btn" data-cat="رياضة">رياضة ⚽</button>
+    <button class="cat-btn" data-cat="فن">فن 🎨</button>
+  </div>
+
+  <main class="card" id="quizCard">
+    <div class="timer-wrap"><div class="timer-fill" id="timerFill"></div><span id="timerText">20 ث</span></div>
+    <span class="chip" id="qCategory">عامة</span>
+    <h2 class="question" id="questionText">اضغط «ابدأ اللعب» للبدء</h2>
+    <div class="options" id="options"></div>
+    <p class="message" id="message" role="status"></p>
+    <button class="btn btn-primary" id="startBtn">▶️ ابدأ اللعب</button>
+    <button class="btn btn-next hidden" id="nextBtn">السؤال التالي ➜</button>
+  </main>
+
+  <div class="win hidden" id="winBox">
+    <h2 id="gradeTitle">🎉 انتهت الجولة!</h2>
+    <p class="big-score"><strong id="finalScore"></strong> نقطة</p>
+    <p>إجابات صحيحة: <strong id="finalCorrect"></strong> من 10</p>
+    <p id="gradeText"></p>
+    <p>أفضل نتيجة: <strong id="finalBest"></strong></p>
+    <button class="btn btn-primary" id="againBtn">🔄 العب مرة أخرى</button>
+  </div>
+
+  <footer class="footer">أسئلة عربية متنوعة — بدون إنترنت وبدون حساب</footer>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

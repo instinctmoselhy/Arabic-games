@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>كلمات وألغاز — لعبة الكلمة اليومية</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+  <header class="header">
+    <h1>🧩 كلمات وألغاز</h1>
+    <p class="subtitle">رتّب الحروف واكتشف الكلمة</p>
+  </header>
+
+  <div class="stats">
+    <div class="stat"><span class="stat-label">النقاط</span><strong id="score">0</strong></div>
+    <div class="stat"><span class="stat-label">المستوى</span><strong id="level">1</strong></div>
+    <div class="stat"><span class="stat-label">السلسلة 🔥</span><strong id="streak">0</strong></div>
+    <div class="stat"><span class="stat-label">أفضل نتيجة</span><strong id="best">0</strong></div>
+  </div>
+
+  <div class="daily" id="dailyBanner">📅 كلمة اليوم: <span id="dailyDate"></span></div>
+
+  <div class="progress"><div class="progress-fill" id="progressFill"></div></div>
+  <p class="progress-text" id="progressText">الكلمة 1 من 30</p>
+
+  <main class="card">
+    <div class="meta">
+      <span class="chip" id="category">طبيعة</span>
+      <span class="timer" id="timer">⏱ 0 ث</span>
+    </div>
+    <p class="hint">💡 <span id="hintText"></span></p>
+
+    <div class="answer" id="answerSlots" aria-label="إجابتك"></div>
+
+    <p class="label">الحروف المبعثرة — اضغط عليها بالترتيب:</p>
+    <div class="letters" id="letterBank" aria-label="الحروف"></div>
+
+    <div class="actions">
+      <button class="btn btn-primary" id="checkBtn">✅ تحقق</button>
+      <button class="btn" id="hintBtn">💡 تلميح (−20)</button>
+      <button class="btn" id="clearBtn">🗑 مسح</button>
+    </div>
+    <p class="message" id="message" role="status"></p>
+    <button class="btn btn-next hidden" id="nextBtn">الكلمة التالية ➜</button>
+    <button class="btn btn-next hidden" id="dailyBtn">📅 العب كلمة اليوم</button>
+  </main>
+
+  <div class="win hidden" id="winBox">
+    <h2>🎉 مبروك! خلّصت كل الكلمات</h2>
+    <p>نتيجتك النهائية: <strong id="finalScore"></strong></p>
+    <p>أفضل نتيجة: <strong id="finalBest"></strong></p>
+    <button class="btn btn-primary" id="restartBtn">🔄 العب من جديد</button>
+  </div>
+
+  <footer class="footer">لعبة عربية بسيطة — بدون إنترنت، وبدون حساب</footer>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
